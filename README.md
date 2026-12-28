@@ -105,7 +105,7 @@ to the Pico, and a comparison with a hand-written model.
 
 ▶️ **Watch it on YouTube:** [TinyML Tutorial – Temperature Trend Detector on Raspberry Pi Pico](https://www.youtube.com/watch?v=Xj3gs4k7yqc)
 
-## Authors
+## Video Authors
 
 - Filip Sobieraj
 - Paweł Wdowik
